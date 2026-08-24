@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-white/10;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #040406;
+  }
+
+  body {
+    @apply bg-ink-950 text-white antialiased;
+    font-feature-settings: "ss01" 1, "cv01" 1;
+  }
+
+  ::selection {
+    @apply bg-brand-500/40 text-white;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #040406;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #2a2a3d;
+    border-radius: 999px;
+    border: 2px solid #040406;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3a3a55;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/[0.03] backdrop-blur-xl border border-white/10;
+  }
+
+  .glass-strong {
+    @apply bg-white/[0.06] backdrop-blur-2xl border border-white/[0.12];
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-brand-200 via-brand-400 to-violet-300 bg-clip-text text-transparent;
+  }
+
+  .text-gradient-b {
+    @apply bg-gradient-to-b from-white to-white/60 bg-clip-text text-transparent;
+  }
+
+  .section-pad {
+    @apply py-24 md:py-32;
+  }
+
+  .kicker {
+    @apply inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-brand-300;
+  }
+
+  .card-surface {
+    @apply relative rounded-2xl border border-white/10 bg-white/[0.02] shadow-card;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold tracking-tight transition-all duration-300 whitespace-nowrap;
+  }
+
+  .btn-primary {
+    @apply btn bg-gradient-to-r from-brand-500 to-brand-700 text-white shadow-glow-sm hover:shadow-glow hover:-translate-y-0.5;
+  }
+
+  .btn-outline {
+    @apply btn border border-white/15 bg-white/[0.02] text-white hover:bg-white/[0.08] hover:border-white/30;
+  }
+
+  .btn-ghost {
+    @apply btn text-white/80 hover:text-white;
+  }
+}
+
+@layer utilities {
+  .bg-grid {
+    background-image: theme("backgroundImage.grid-pattern");
+    background-size: theme("backgroundSize.grid");
+  }
+
+  .mask-fade-b {
+    mask-image: linear-gradient(to bottom, black 60%, transparent 100%);
+  }
+
+  .mask-fade-x {
+    mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+  }
+}
