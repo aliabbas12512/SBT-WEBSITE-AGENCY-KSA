@@ -220,8 +220,14 @@ export default function Contact() {
                     <p className="text-xs font-semibold uppercase tracking-wider text-white/40">
                       Email
                     </p>
-                    <a href={`mailto:${SITE.email}`} className="text-sm text-white/80 hover:text-white">
+                    <a href={`mailto:${SITE.email}`} className="block text-sm text-white/80 hover:text-white">
                       {SITE.email}
+                    </a>
+                    <a
+                      href={`mailto:${SITE.emailSecondary}`}
+                      className="block text-sm text-white/60 hover:text-white"
+                    >
+                      {SITE.emailSecondary}
                     </a>
                   </div>
                 </div>

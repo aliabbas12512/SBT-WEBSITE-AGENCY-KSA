@@ -39,16 +39,15 @@ export const SITE = {
   tagline: "Build. Brand. Market. Grow.",
   description:
     "SBT helps businesses build powerful digital brands with premium websites, branding, Google setup, digital marketing, advertising and complete online business solutions.",
-  // PLACEHOLDER — replace with the real business phone number.
-  phone: "+966 00 000 0000",
-  phoneHref: "tel:+9660000000",
-  // PLACEHOLDER — replace with the real WhatsApp Business number (E.164, no spaces) for the wa.me link.
-  whatsappNumber: "9660000000000",
+  phone: "+966 57 206 5269",
+  phoneHref: "tel:+966572065269",
+  // WhatsApp Business number (E.164, no spaces) used for the wa.me link.
+  whatsappNumber: "966508202459",
   get whatsappHref() {
     return `https://wa.me/${this.whatsappNumber}`;
   },
-  // PLACEHOLDER — replace with the real business email address.
-  email: "info@sbtagency.com",
+  email: "sbt.websites@gmail.com",
+  emailSecondary: "sbt.abbas123@gmail.com",
   // PLACEHOLDER — replace with the real registered address / service area.
   address: "Riyadh, Kingdom of Saudi Arabia",
   serviceArea: "Serving Saudi Arabia & clients worldwide",
