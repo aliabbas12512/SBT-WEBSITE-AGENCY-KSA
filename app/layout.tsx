@@ -28,7 +28,8 @@ export const metadata: Metadata = {
   keywords: [
     "web design agency Saudi Arabia",
     "digital marketing agency KSA",
-    "branding agency Riyadh",
+    "branding agency Dammam",
+    "web design Dammam Khobar Qatif Dhahran",
     "website development company",
     "SEO agency Saudi Arabia",
     "Google Business setup",
@@ -97,9 +98,10 @@ const jsonLd = {
   address: {
     "@type": "PostalAddress",
     addressCountry: "SA",
-    addressLocality: "Riyadh",
+    addressLocality: "Dammam",
+    addressRegion: "Eastern Province",
   },
-  areaServed: ["Saudi Arabia", "Worldwide"],
+  areaServed: ["Dammam", "Khobar", "Qatif", "Dhahran", "Saudi Arabia", "Worldwide"],
   sameAs: Object.values(SITE.social),
   makesOffer: [
     "Website Design & Development",

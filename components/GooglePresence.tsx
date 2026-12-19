@@ -68,7 +68,7 @@ export default function GooglePresence() {
                     <div className="mt-3 space-y-1.5 text-xs text-white/50">
                       <div className="flex items-center gap-1.5">
                         <MapPin className="h-3.5 w-3.5 text-brand-300" />
-                        Riyadh, Saudi Arabia
+                        Dammam, Eastern Province, Saudi Arabia
                       </div>
                       <div className="flex items-center gap-1.5">
                         <Clock3 className="h-3.5 w-3.5 text-brand-300" />

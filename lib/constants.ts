@@ -49,8 +49,8 @@ export const SITE = {
   email: "sbt.websites@gmail.com",
   emailSecondary: "sbt.abbas123@gmail.com",
   // PLACEHOLDER — replace with the real registered address / service area.
-  address: "Riyadh, Kingdom of Saudi Arabia",
-  serviceArea: "Serving Saudi Arabia & clients worldwide",
+  address: "Dammam, Eastern Province, Kingdom of Saudi Arabia",
+  serviceArea: "Serving Dammam, Khobar, Qatif, Dhahran & clients worldwide",
   url: "https://sbtagency.com", // PLACEHOLDER — replace with the live production domain.
   social: {
     // PLACEHOLDER — replace with real social profile URLs.
