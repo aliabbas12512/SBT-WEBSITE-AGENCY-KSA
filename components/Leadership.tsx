@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Mail, MessageCircle, Building2 } from "lucide-react";
 import Container from "./ui/Container";
 import SectionHeading from "./ui/SectionHeading";
@@ -18,7 +17,7 @@ export default function Leadership() {
         <SectionHeading kicker="Leadership" title="Led by Our Chief Executive Officer." />
         <div className="mx-auto mt-14 grid max-w-4xl gap-8 rounded-3xl border border-white/10 bg-white/[0.03] p-8 sm:grid-cols-[180px_1fr] md:p-10">
           <div className="mx-auto">
-            <Image src="/ceo-ali-abbas.jpg" alt="Ali Abbas, Chief Executive Officer of SBT SERVICES LTD" width={180} height={180} className="h-44 w-44 rounded-3xl object-cover ring-1 ring-white/15" />
+            <div aria-label="Ali Abbas, Chief Executive Officer of SBT SERVICES LTD" className="flex h-44 w-44 items-center justify-center rounded-3xl bg-gradient-to-br from-brand-400 to-brand-700 font-display text-6xl font-bold text-white ring-1 ring-white/15">AA</div>
           </div>
           <div>
             <h3 className="font-display text-2xl font-semibold text-white">Ali Abbas</h3>
