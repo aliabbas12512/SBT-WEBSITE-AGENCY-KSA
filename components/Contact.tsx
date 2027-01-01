@@ -258,7 +258,7 @@ export default function Contact() {
                     <p className="text-xs font-semibold uppercase tracking-wider text-white/40">
                       Availability
                     </p>
-                    <p className="text-sm text-white/80">24/7 Support Available</p>
+                    <p className="text-sm text-white/80">Fast Response Support</p>
                   </div>
                 </div>
               </div>

@@ -35,28 +35,33 @@ import {
  */
 export const SITE = {
   name: "SBT",
-  fullName: "SBT Websites & Services",
+  fullName: "SBT SERVICES LTD",
+  legalName: "SBT SERVICES LTD",
+  companyNumber: "17621598",
+  registeredIn: "England and Wales",
+  ceo: "Ali Abbas",
+  ceoTitle: "Chief Executive Officer",
   tagline: "Build. Brand. Market. Grow.",
   description:
     "SBT helps businesses build powerful digital brands with premium websites, branding, Google setup, digital marketing, advertising and complete online business solutions.",
-  phone: "+966 57 206 5269",
-  phoneHref: "tel:+966572065269",
+  phone: "+966 50 820 2459",
+  phoneHref: "tel:+966508202459",
   // WhatsApp Business number (E.164, no spaces) used for the wa.me link.
   whatsappNumber: "966508202459",
   get whatsappHref() {
     return `https://wa.me/${this.whatsappNumber}`;
   },
-  email: "sbt.websites@gmail.com",
+  email: "sbt.abbas123@gmail.com",
   emailSecondary: "sbt.abbas123@gmail.com",
   // PLACEHOLDER — replace with the real registered address / service area.
   address: "Dammam, Eastern Province, Kingdom of Saudi Arabia",
   serviceArea: "Serving Dammam, Khobar, Qatif, Dhahran & clients worldwide",
-  url: "https://sbtagency.com", // PLACEHOLDER — replace with the live production domain.
+  url: "https://sbt-website-agency-ksa.vercel.app",
   social: {
     // PLACEHOLDER — replace with real social profile URLs.
-    instagram: "https://instagram.com/sbtagency",
-    facebook: "https://facebook.com/sbtagency",
-    linkedin: "https://linkedin.com/company/sbtagency",
+    instagram: "https://instagram.com/aliabbas12512",
+    facebook: "https://facebook.com/61585569513659",
+    linkedin: "https://www.linkedin.com/in/ali-abbas-269b27280",
     x: "https://x.com/sbtagency",
     tiktok: "https://tiktok.com/@sbtagency",
   },
@@ -447,31 +452,10 @@ export type Testimonial = {
   role: string;
 };
 
-// PLACEHOLDER TESTIMONIALS — no real client reviews were provided.
-// Replace these with genuine client testimonials before launch.
-export const TESTIMONIALS: Testimonial[] = [
-  {
-    quote:
-      "Client testimonial placeholder — replace with a real quote describing the results SBT delivered for this business.",
-    name: "Client Name Placeholder",
-    role: "Business Owner, Industry Placeholder",
-  },
-  {
-    quote:
-      "Client testimonial placeholder — replace with a real quote describing the experience of working with SBT.",
-    name: "Client Name Placeholder",
-    role: "Founder, Industry Placeholder",
-  },
-  {
-    quote:
-      "Client testimonial placeholder — replace with a real quote describing the measurable growth achieved.",
-    name: "Client Name Placeholder",
-    role: "Marketing Lead, Industry Placeholder",
-  },
-];
+export const TESTIMONIALS: Testimonial[] = [];
 
 export const TRUST_INDICATORS = [
-  { icon: Clock, label: "24/7 Support" },
+  { icon: Clock, label: "Fast Response Support" },
   { icon: Zap, label: "Fast Response" },
   { icon: ShieldCheck, label: "Complete Digital Solutions" },
   { icon: Users, label: "Saudi Arabia & Worldwide" },

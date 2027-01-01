@@ -111,7 +111,7 @@ export default function Support() {
             <Reveal delay={0.1}>
               <div className="mt-8 inline-flex items-center gap-2.5 rounded-full border border-brand-500/30 bg-brand-500/10 px-5 py-2.5">
                 <LifeBuoy className="h-4 w-4 text-brand-300" />
-                <span className="text-sm font-semibold text-brand-200">24/7 Availability</span>
+                <span className="text-sm font-semibold text-brand-200">Fast Response</span>
               </div>
             </Reveal>
             <Reveal delay={0.18}>

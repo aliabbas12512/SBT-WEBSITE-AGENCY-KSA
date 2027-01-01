@@ -21,8 +21,8 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "SBT Websites & Services | Web Design, Branding & Digital Marketing",
-    template: "%s | SBT Websites & Services",
+    default: "SBT SERVICES LTD | Web Design, AI Software & Digital Marketing",
+    template: "%s | SBT SERVICES LTD",
   },
   description: SITE.description,
   keywords: [
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     type: "website",
     url: SITE.url,
     siteName: SITE.fullName,
-    title: "SBT Websites & Services | Web Design, Branding & Digital Marketing",
+    title: "SBT SERVICES LTD | Web Design, AI Software & Digital Marketing",
     description: SITE.description,
     locale: "en_US",
     images: [
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SBT Websites & Services | Web Design, Branding & Digital Marketing",
+    title: "SBT SERVICES LTD | Web Design, AI Software & Digital Marketing",
     description: SITE.description,
     images: ["/opengraph-image"],
   },

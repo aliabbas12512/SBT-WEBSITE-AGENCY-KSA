@@ -20,7 +20,7 @@ export default function Footer() {
                 S
               </span>
               <span className="font-display text-lg font-semibold text-white">
-                SBT Websites &amp; Services
+                SBT SERVICES LTD
               </span>
             </a>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/50">
@@ -100,17 +100,28 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2 text-sm text-white/60">
                 <LifeBuoy className="h-3.5 w-3.5" />
-                24/7 Support
+                Fast Response Support
               </li>
             </ul>
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 sm:flex-row">
-          <p className="text-xs text-white/40">
-            © 2026 SBT Websites &amp; Services. All Rights Reserved.
+        <div className="mt-14 border-t border-white/10 pt-8">
+          <p className="text-xs leading-relaxed text-white/45">
+            SBT SERVICES LTD, registered in England and Wales, company number 17621598.
+            Chief Executive Officer: Ali Abbas. Operations in the United Kingdom and
+            Dammam, Eastern Province, Saudi Arabia.
           </p>
-          <p className="text-xs text-white/30">Designed &amp; built for premium digital growth.</p>
+          <div className="mt-4 flex flex-col items-center justify-between gap-4 sm:flex-row">
+            <p className="text-xs text-white/40">
+              © 2027 SBT SERVICES LTD. All Rights Reserved.
+            </p>
+            <nav className="flex gap-5 text-xs text-white/50">
+              <a href="/terms" className="hover:text-white">Terms of Service</a>
+              <a href="/privacy" className="hover:text-white">Privacy Policy</a>
+              <a href="/refund" className="hover:text-white">Refund Policy</a>
+            </nav>
+          </div>
         </div>
       </Container>
     </footer>

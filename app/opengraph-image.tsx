@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "SBT Websites & Services — Build. Brand. Market. Grow.";
+export const alt = "SBT SERVICES LTD — Build. Brand. Market. Grow.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -59,7 +59,7 @@ export default async function Image() {
             display: "flex",
           }}
         >
-          SBT Websites &amp; Services
+          SBT SERVICES LTD
         </div>
       </div>
     ),

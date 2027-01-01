@@ -55,7 +55,7 @@ export default function GooglePresence() {
                   </div>
                   <div className="min-w-0 flex-1">
                     <p className="truncate font-display text-base font-semibold text-white">
-                      SBT Websites &amp; Services
+                      SBT SERVICES LTD
                     </p>
                     <div className="mt-1 flex items-center gap-1.5">
                       <div className="flex text-amber-400">
@@ -72,7 +72,7 @@ export default function GooglePresence() {
                       </div>
                       <div className="flex items-center gap-1.5">
                         <Clock3 className="h-3.5 w-3.5 text-brand-300" />
-                        Open · 24/7 Support Available
+                        Open · Fast Response Support
                       </div>
                       <div className="flex items-center gap-1.5">
                         <Phone className="h-3.5 w-3.5 text-brand-300" />

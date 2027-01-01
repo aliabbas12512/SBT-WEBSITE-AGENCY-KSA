@@ -11,7 +11,7 @@ import Support from "@/components/Support";
 import WhyUs from "@/components/WhyUs";
 import Process from "@/components/Process";
 import Packages from "@/components/Packages";
-import Testimonials from "@/components/Testimonials";
+import Leadership from "@/components/Leadership";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -33,7 +33,7 @@ export default function Home() {
         <WhyUs />
         <Process />
         <Packages />
-        <Testimonials />
+        <Leadership />
         <About />
         <Contact />
       </main>
