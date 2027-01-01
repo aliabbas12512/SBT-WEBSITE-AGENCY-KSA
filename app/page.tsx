@@ -12,6 +12,7 @@ import WhyUs from "@/components/WhyUs";
 import Process from "@/components/Process";
 import Packages from "@/components/Packages";
 import Leadership from "@/components/Leadership";
+import Cabins from "@/components/Cabins";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -34,6 +35,7 @@ export default function Home() {
         <Process />
         <Packages />
         <Leadership />
+        <Cabins />
         <About />
         <Contact />
       </main>

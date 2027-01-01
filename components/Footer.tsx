@@ -70,6 +70,11 @@ export default function Footer() {
                   </a>
                 </li>
               ))}
+              <li>
+                <a href="https://sbt-cabins.vercel.app/" target="_blank" rel="noopener noreferrer" className="text-sm text-white/60 transition-colors hover:text-white">
+                  SBT Cabins
+                </a>
+              </li>
             </ul>
           </div>
 
